@@ -10,6 +10,9 @@ const PHOTOS = [
 export default function Page() {
   return (
     <main className="mx-auto max-w-5xl px-5 py-16">
+      <h1 className="mb-14 text-center text-5xl font-extrabold uppercase tracking-tight text-red-600 sm:text-7xl">
+        Get ready for court
+      </h1>
       <div className="grid gap-x-8 gap-y-14 sm:grid-cols-2">
         {PHOTOS.map((p) => (
           <figure key={p.src} className="flex flex-col">
